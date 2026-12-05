@@ -1,92 +1,116 @@
 <!DOCTYPE html>
 <html lang="kk"><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
+/* Qazaq Debate брендбугы: тек осы түстер */
+:root{--navy:#0C2242;--royal:#1E53A5;--gold:#CDA66A;--w:#FFFFFF;--w60:rgba(255,255,255,.6);--w20:rgba(255,255,255,.2);--m:96px}
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:#000;font-family:Montserrat,'Noto Color Emoji',sans-serif}
-.s{width:1080px;height:1920px;position:relative;overflow:hidden;color:#fff;
-  background:radial-gradient(ellipse 120% 70% at 85% 0%,#1b2d63 0%,#0c1638 45%,#070d24 100%);
-  padding:170px 96px 0;margin-bottom:20px}
-.s::before{content:"";position:absolute;inset:0;
-  background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
-  background-size:60px 60px}
-.corner{position:absolute;top:-140px;right:-140px;width:520px;height:520px;border:3px solid rgba(212,170,88,.55);transform:rotate(45deg)}
-.corner.c2{top:-60px;right:-60px;width:360px;height:360px;border-color:rgba(212,170,88,.3)}
-.gold{color:#D9AE55}
-.tag{display:inline-block;font-weight:700;font-size:34px;letter-spacing:6px;color:#D9AE55;
-  border:2px solid rgba(217,174,85,.6);padding:16px 30px;border-radius:60px;position:relative}
-.rule{width:120px;height:6px;background:#D9AE55;margin:56px 0;border-radius:3px;position:relative}
-h1{font-weight:900;font-size:120px;line-height:1.05;position:relative}
-h2{font-weight:800;font-size:96px;line-height:1.1;position:relative}
-p.lead{font-weight:600;font-size:50px;line-height:1.35;position:relative;color:#e9ecf5}
-.mega{font-weight:900;font-size:330px;line-height:.9;letter-spacing:-6px;color:#D9AE55;position:relative;margin-top:30px}
-.foot{position:absolute;left:96px;right:96px;bottom:110px;display:flex;justify-content:space-between;align-items:center;
-  border-top:2px solid rgba(217,174,85,.45);padding-top:44px;font-size:40px}
-.brand{font-weight:800;letter-spacing:1px}
-.brand b{color:#D9AE55}
-.num{font-weight:700;color:#D9AE55}
-.sticker{position:relative;margin-top:70px;height:430px;border-radius:40px}
-.hint{position:relative;font-weight:700;font-size:46px;color:#D9AE55;margin-top:40px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;position:relative;margin-top:60px}
-.team{border:2px solid rgba(217,174,85,.55);border-radius:32px;padding:40px 36px;background:rgba(255,255,255,.04)}
-.team .ab{font-weight:900;font-size:76px;color:#D9AE55}
-.team .nm{font-weight:600;font-size:36px;margin-top:10px;color:#e9ecf5}
-.big-bottom{position:absolute;left:96px;right:96px;bottom:330px}
+body{background:#000;font-family:'Geologica',Arial,sans-serif}
+.s{width:1080px;height:1920px;position:relative;overflow:hidden;color:var(--w);background:var(--navy);margin-bottom:20px}
+.s.grad{background:linear-gradient(135deg,var(--navy) 0%,var(--navy) 35%,var(--royal) 100%)}
+.mark{position:absolute;width:1300px;height:1300px;right:-560px;bottom:-300px;border-radius:50%;border:150px solid var(--w);opacity:.05}
+.grad .mark{right:-420px;bottom:140px;opacity:.07}
+.chip{position:absolute;top:150px;left:var(--m);font-size:26px;font-weight:600;letter-spacing:.14em;display:flex;gap:18px;align-items:center}
+.chip b{color:var(--gold);font-weight:600}
+.chip i{width:40px;height:2px;background:var(--gold);display:block}
+.logo{position:absolute;top:142px;right:var(--m);font-size:22px;font-weight:700;letter-spacing:.2em;line-height:1.15;text-align:right}
+.logo span{color:var(--gold)}
+.box{position:absolute;left:var(--m);right:var(--m)}
+.rule{width:160px;height:4px;background:var(--gold);margin:56px 0}
+.eyebrow{font-size:34px;font-weight:400;color:var(--w60);letter-spacing:.06em}
+.t1{font-size:62px;font-weight:400;line-height:1.3}
+.t1 b{color:var(--gold);font-weight:600}
+.h{font-size:104px;font-weight:700;line-height:1.02;letter-spacing:-.01em}
+.h b{color:var(--gold);font-weight:700}
+.big{font-size:330px;font-weight:700;line-height:.85;letter-spacing:-.03em;color:var(--gold)}
+.qn{font-size:250px;font-weight:700;color:var(--gold);line-height:.8;letter-spacing:-.03em}
+.foot{position:absolute;left:var(--m);right:var(--m);bottom:120px;display:flex;justify-content:space-between;align-items:center;
+  border-top:2px solid var(--w20);padding-top:40px;font-size:28px;font-weight:400;color:var(--w60);letter-spacing:.08em}
+.foot b{color:var(--gold);font-weight:600}
+/* репост шаблоны: пост түсетін бос аймақ (4:5) */
+.slot{position:absolute;left:150px;right:150px;top:560px;height:975px}
+.slot i{position:absolute;width:70px;height:70px;border-color:var(--gold);border-style:solid;border-width:0}
+.slot .a{left:-30px;top:-30px;border-left-width:4px;border-top-width:4px}
+.slot .b{right:-30px;top:-30px;border-right-width:4px;border-top-width:4px}
+.slot .c{left:-30px;bottom:-30px;border-left-width:4px;border-bottom-width:4px}
+.slot .d{right:-30px;bottom:-30px;border-right-width:4px;border-bottom-width:4px}
 </style></head><body>
 
-<!-- 1 -->
-<div class="s" id="s1"><div class="corner"></div><div class="corner c2"></div>
-  <span class="tag">ЖАҚЫНДА · ЖАҢА ВИДЕО</span>
-  <div class="mega">БПФ</div>
-  <p class="lead" style="margin-top:40px;font-size:44px">Британ парламенттік форматы 🎙</p>
-  <div class="rule"></div>
-  <p class="lead">4 команда.<br>8 спикер.<br><span class="gold">1 жеңімпаз.</span></p>
-  <div class="big-bottom"><h1 style="font-size:108px">Күтесің бе? 🔥</h1></div>
-  <div class="foot"><span class="brand">Qazaq <b>Debate</b></span><span class="num">1/5</span></div>
-</div>
-
-<!-- 2 -->
-<div class="s" id="s2"><div class="corner"></div><div class="corner c2"></div>
-  <span class="tag">СҰРАҚ</span>
-  <div class="rule"></div>
-  <h2>БПФ форматында ойнап көрдің бе? 🤔</h2>
-  <div class="sticker"></div>
-  <p class="hint">👆 Дауыс бер</p>
-  <div class="foot"><span class="brand">Qazaq <b>Debate</b></span><span class="num">2/5</span></div>
-</div>
-
-<!-- 3 -->
-<div class="s" id="s3"><div class="corner"></div><div class="corner c2"></div>
-  <span class="tag">КВИЗ 🧠</span>
-  <div class="rule"></div>
-  <h2>БПФ-та неше команда болады?</h2>
-  <div class="sticker"></div>
-  <p class="hint">Жауабы — келесі стористе 👉</p>
-  <div class="foot"><span class="brand">Qazaq <b>Debate</b></span><span class="num">3/5</span></div>
-</div>
-
-<!-- 4 -->
-<div class="s" id="s4"><div class="corner"></div><div class="corner c2"></div>
-  <span class="tag">ЖАУАБЫ</span>
-  <div class="rule"></div>
-  <h2>Дұрыс жауап — <span class="gold">4 команда</span> ✅</h2>
-  <div class="grid">
-    <div class="team"><div class="ab">OG</div><div class="nm">1-үкімет</div></div>
-    <div class="team"><div class="ab">OO</div><div class="nm">1-оппозиция</div></div>
-    <div class="team"><div class="ab">CG</div><div class="nm">2-үкімет</div></div>
-    <div class="team"><div class="ab">CO</div><div class="nm">2-оппозиция</div></div>
+<!-- 1: АПФ еске салу + сұрақ -->
+<div class="s" id="s1"><div class="mark"></div>
+  <div class="chip"><i></i><b>ДЕБАТ</b>ФОРМАТТАРЫ</div>
+  <div class="logo">QAZAQ<br><span>DEBATE</span></div>
+  <div class="box" style="top:380px">
+    <p class="eyebrow">Алдыңғы видеода</p>
+    <p class="t1" style="margin-top:28px">Қазақстандағы ең танымал, ең көп ойналатын формат — <b>АПФ</b> туралы түсіндірдік.</p>
+    <p class="h" style="font-size:88px;margin-top:44px">Көрдің бе?</p>
   </div>
-  <p class="lead" style="margin-top:70px">Әр командада — 2 спикер.<br>Ең қызық сәті — <span class="gold">видеода</span> 😏</p>
-  <div class="foot"><span class="brand">Qazaq <b>Debate</b></span><span class="num">4/5</span></div>
+  <!-- бос орын: сауалнама стикері (~ 820–1150px) -->
+  <div class="box" style="top:1220px">
+    <div class="rule" style="margin:0 0 48px"></div>
+    <p class="t1">Ал <b>әлем бойынша</b> ең танымал дебат форматы қандай деп ойлайсың?</p>
+  </div>
+  <div class="foot"><span>QAZAQ <b>DEBATE</b></span><span>01</span></div>
 </div>
 
-<!-- 5 -->
-<div class="s" id="s5"><div class="corner"></div><div class="corner c2"></div>
-  <span class="tag">БПФ · ЖАҢА ВИДЕО</span>
-  <div class="rule"></div>
-  <h2>Видео шығуына дейін ⏳</h2>
-  <div class="sticker"></div>
-  <div class="big-bottom"><h1>Еске салғышты <span class="gold">қос</span> 🔔</h1></div>
-  <div class="foot"><span class="brand">Qazaq <b>Debate</b></span><span class="num">5/5</span></div>
+<!-- 2: Әрине, бұл БПФ -->
+<div class="s grad" id="s2"><div class="mark"></div>
+  <div class="chip"><i></i><b>ЖАУАБЫ</b></div>
+  <div class="logo">QAZAQ<br><span>DEBATE</span></div>
+  <div class="box" style="top:600px">
+    <p class="t1" style="font-size:72px">Әрине, бұл —</p>
+    <div class="big" style="margin-top:40px">БПФ</div>
+    <div class="rule"></div>
+    <p class="t1">Британ парламенттік форматы.<br>Әлемдегі ең ірі дебат<br>турнирлерінің форматы.</p>
+  </div>
+  <div class="foot"><span>QAZAQ <b>DEBATE</b></span><span>02</span></div>
+</div>
+
+<!-- 3: Біліміңді тексерейік -->
+<div class="s" id="s3"><div class="mark"></div>
+  <div class="chip"><i></i><b>КВИЗ</b></div>
+  <div class="logo">QAZAQ<br><span>DEBATE</span></div>
+  <div class="box" style="top:640px">
+    <p class="eyebrow">Ал енді</p>
+    <p class="h" style="margin-top:36px">Сенің <b>БПФ</b> туралы біліміңді тексеріп көрейік</p>
+    <div class="rule"></div>
+    <p class="t1" style="color:var(--w60)">3 сұрақ. Келесі сторисқа өт.</p>
+  </div>
+  <div class="foot"><span>QAZAQ <b>DEBATE</b></span><span>03</span></div>
+</div>
+
+<!-- 4-6: квиз сұрақтары, төменде квиз стикеріне бос орын -->
+<div class="s" id="s4"><div class="mark"></div>
+  <div class="chip"><i></i><b>КВИЗ</b>1 / 3</div>
+  <div class="logo">QAZAQ<br><span>DEBATE</span></div>
+  <div class="box" style="top:340px"><div class="qn">01</div><div class="rule"></div>
+    <p class="h" style="font-size:92px">БПФ-та бір раундта неше команда ойнайды?</p></div>
+  <div class="foot"><span>QAZAQ <b>DEBATE</b></span><span>04</span></div>
+</div>
+
+<div class="s" id="s5"><div class="mark"></div>
+  <div class="chip"><i></i><b>КВИЗ</b>2 / 3</div>
+  <div class="logo">QAZAQ<br><span>DEBATE</span></div>
+  <div class="box" style="top:340px"><div class="qn">02</div><div class="rule"></div>
+    <p class="h" style="font-size:92px">Бір раундта барлығы неше спикер сөйлейді?</p></div>
+  <div class="foot"><span>QAZAQ <b>DEBATE</b></span><span>05</span></div>
+</div>
+
+<div class="s" id="s6"><div class="mark"></div>
+  <div class="chip"><i></i><b>КВИЗ</b>3 / 3</div>
+  <div class="logo">QAZAQ<br><span>DEBATE</span></div>
+  <div class="box" style="top:340px"><div class="qn">03</div><div class="rule"></div>
+    <p class="h" style="font-size:92px">БПФ-та әр спикерге қанша минут беріледі?</p></div>
+  <div class="foot"><span>QAZAQ <b>DEBATE</b></span><span>06</span></div>
+</div>
+
+<!-- 7: репост шаблоны -->
+<div class="s grad" id="s7"><div class="mark"></div>
+  <div class="chip"><i></i><b>ЖАҢА</b>ВИДЕО</div>
+  <div class="logo">QAZAQ<br><span>DEBATE</span></div>
+  <div class="box" style="top:300px"><p class="h" style="font-size:96px">Видео шықты: <b>БПФ</b></p></div>
+  <div class="slot"><i class="a"></i><i class="b"></i><i class="c"></i><i class="d"></i></div>
+  <div class="box" style="top:1590px"><p class="t1" style="font-size:52px">Постты басып, толығын көр</p></div>
+  <div class="foot"><span>QAZAQ <b>DEBATE</b></span><span>07</span></div>
 </div>
 </body></html>
