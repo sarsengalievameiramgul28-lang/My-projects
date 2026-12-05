@@ -34,6 +34,23 @@ body{background:#000;font-family:'Geologica',Arial,sans-serif}
 .slot .b{right:-30px;top:-30px;border-right-width:4px;border-top-width:4px}
 .slot .c{left:-30px;bottom:-30px;border-left-width:4px;border-bottom-width:4px}
 .slot .d{right:-30px;bottom:-30px;border-right-width:4px;border-bottom-width:4px}
+
+/* светлые темы (только оттенки брендбука) */
+.s.light{background:#FFFFFF;color:var(--navy)}
+.s.beige{background:#F3EBDD;color:var(--navy)}
+.s.goldbg{background:var(--gold);color:var(--navy)}
+.light .mark,.beige .mark{border-color:var(--navy);opacity:.05}
+.goldbg .mark{border-color:var(--w);opacity:.18}
+.light .eyebrow,.beige .eyebrow,.light .foot,.beige .foot{color:rgba(12,34,66,.6)}
+.light .foot,.beige .foot{border-top-color:rgba(12,34,66,.15)}
+.light .h b,.beige .h b,.light .t1 b,.beige .t1 b{color:var(--royal)}
+.light .chip b,.beige .chip b{color:var(--royal)}
+.light .chip i,.beige .chip i{background:var(--royal)}
+.goldbg .chip b,.goldbg .logo span,.goldbg .foot b,.goldbg .big,.goldbg .h b,.goldbg .t1 b{color:var(--w)}
+.goldbg .chip i,.goldbg .rule{background:var(--navy)}
+.goldbg .foot{color:rgba(12,34,66,.7);border-top-color:rgba(12,34,66,.25)}
+.light .logo span,.beige .logo span,.light .foot b,.beige .foot b{color:var(--royal)}
+.goldbg .big{color:var(--navy)}
 </style></head><body>
 
 <!-- 1: АПФ еске салу + сұрақ -->
@@ -53,7 +70,7 @@ body{background:#000;font-family:'Geologica',Arial,sans-serif}
 </div>
 
 <!-- 2: Әрине, бұл БПФ -->
-<div class="s grad" id="s2"><div class="mark"></div>
+<div class="s goldbg" id="s2"><div class="mark"></div>
   <div class="chip"><i></i><b>ЖАУАБЫ</b></div>
   <div class="logo">QAZAQ<br><span>DEBATE</span></div>
   <div class="box" style="top:600px">
@@ -66,20 +83,20 @@ body{background:#000;font-family:'Geologica',Arial,sans-serif}
 </div>
 
 <!-- 3: Біліміңді тексерейік -->
-<div class="s" id="s3"><div class="mark"></div>
+<div class="s light" id="s3"><div class="mark"></div>
   <div class="chip"><i></i><b>КВИЗ</b></div>
   <div class="logo">QAZAQ<br><span>DEBATE</span></div>
   <div class="box" style="top:640px">
     <p class="eyebrow">Ал енді</p>
     <p class="h" style="margin-top:36px">Сенің <b>БПФ</b> туралы біліміңді тексеріп көрейік</p>
     <div class="rule"></div>
-    <p class="t1" style="color:var(--w60)">3 сұрақ. Келесі сторисқа өт.</p>
+    <p class="t1" style="opacity:.6">3 сұрақ. Келесі сторисқа өт.</p>
   </div>
   <div class="foot"><span>QAZAQ <b>DEBATE</b></span><span>03</span></div>
 </div>
 
 <!-- 4-6: квиз сұрақтары, төменде квиз стикеріне бос орын -->
-<div class="s" id="s4"><div class="mark"></div>
+<div class="s beige" id="s4"><div class="mark"></div>
   <div class="chip"><i></i><b>КВИЗ</b>1 / 3</div>
   <div class="logo">QAZAQ<br><span>DEBATE</span></div>
   <div class="box" style="top:340px"><div class="qn">01</div><div class="rule"></div>
@@ -95,7 +112,7 @@ body{background:#000;font-family:'Geologica',Arial,sans-serif}
   <div class="foot"><span>QAZAQ <b>DEBATE</b></span><span>05</span></div>
 </div>
 
-<div class="s" id="s6"><div class="mark"></div>
+<div class="s light" id="s6"><div class="mark"></div>
   <div class="chip"><i></i><b>КВИЗ</b>3 / 3</div>
   <div class="logo">QAZAQ<br><span>DEBATE</span></div>
   <div class="box" style="top:340px"><div class="qn">03</div><div class="rule"></div>
